@@ -1,7 +1,16 @@
+- title: "<a href='https://www.nature.com/articles/s41467-026-79611-5'>Evolutionary Neuroskeletal Biology</a>"
+  image: nerve.png
+  description:  We outline a comparative framework for understanding bone innervation.
+  authors: Ryan J. North, R. J., E. Bender, S. A. Whitebone, D. Rashid, E. L. Scheller & C. L. Organ. Nature Communications. (2026)
+  link:
+    url: https://www.nature.com/articles/s41467-026-79611-5
+  highlight: 1
+  news2:
+
 - title: "<a href='https://www.nature.com/articles/s42003-026-11259-9'>Predicting discrete traits in evolving systems</a>"
   image: DisPred.png
   description:  We describe and benchmark how phylogenetic discrete models can be used to make Phylogenetically informed predictions.
-  authors: Prall, J., K. Surya, L. Feigin, E. Bender, A. Meade, and C. L. Organ. Communications Biology. (2026). 
+  authors: Prall, J., K. Surya, L. Feigin, E. Bender, A. Meade, and C. L. Organ. Communications Biology. (2026)
   link:
     url: https://www.nature.com/articles/s42003-026-11259-9
   highlight: 1
