@@ -24,3 +24,10 @@ Sci-Phy is a python library for phylogenetic comparative analysis. Sci-Phy can r
 
 [Canopy](https://github.com/ChrisOrgan/Canopy) is a desktop app for viewing, editing and publishing evolutionary trees. It opens the common tree formats (Newick, NEXUS and phyloXML) and lets you build a figure layer by layer. You can add tip labels, support values, clade highlights, heatmaps of trait data, a geologic timescale, or animal silhouettes fetched automatically from PhyloPic. You edit the tree by clicking and dragging: reroot it, rotate or collapse clades, move a clade by dropping it on another branch, or copy a clade from one tree to another. For Bayesian or bootstrap analyses, Canopy can step through every tree in a sample, overlay them as a DensiTree, and build consensus or maximum clade credibility trees with their support values. Clicking any node shows its species and their data, along with tree-shape measures such as the Colless index and γ. When the figure is ready, it exports at publication quality as TIFF, PNG, SVG or PDF, sized for journal columns. Canopy runs on Windows, macOS and Linux and was built in Rust with the help of Claude Code.
 
+### Phloem
+
+![]({{ site.url }}{{ site.baseurl }}/images/respic/logo-on-dark.png){: style="width: 500px; float: left; border: 20px"}
+
+[Phloem](https://github.com/ChrisOrgan/Phloem) is a fast plain-text editor with added support for CSV, TSV, Nexus & sequence formats, built in Rust with Claude Code. Phloem edits a file in two views: as text, or as an alignment with a row for each sequence. Changes in one appear in the other. It opens multi-gigabyte files in about a second or less, and runs on Windows, macOS and Linux. Your favorite text editor with support for comparative biological data.
+
+
