@@ -19,12 +19,13 @@
 
 - name: Kevin Surya
   photo: KS.png
-  info: PhD Student, Department of Mathematical Sciences
+  info: Postdoctoral Fellow
   email: kevinsurya@montana.edu
   number_educ: 3
   education1: BS in Honors Interdisciplinary Studies at Montana State University
-  education2: Interests include statistical modeling and phylogenetic comparative methods
-  education3: Personal <a href="https://suryakevin.github.io/">website</a> 
+  education2: PhD in <a href="https://www.math.montana.edu/">Statistics</a> at Montana State University
+  education3: Interests include statistical modeling and phylogenetic comparative methods
+  education4: Personal <a href="https://suryakevin.github.io/">website</a> 
 
 - name: Jack Prall
   photo: JP.jpg
