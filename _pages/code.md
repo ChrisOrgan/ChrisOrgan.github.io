@@ -26,7 +26,7 @@ Sci-Phy is a python library for phylogenetic comparative analysis. Sci-Phy can r
 
 ### Phloem
 
-![]({{ site.url }}{{ site.baseurl }}/images/respic/Phloem.png){: style="width: 250px; float: left; border: 20px"}
+![]({{ site.url }}{{ site.baseurl }}/images/respic/Phloem.png){: style="width: 200px; float: left; border: 20px"}
 
 [Phloem](https://github.com/ChrisOrgan/Phloem) is a fast, plain-text editor for comparative biological data, built in Rust with Claude Code, that runs on Windows, macOS and Linux and opens multi-gigabyte files in about a second or less. It shows a file either as text or as an alignment with one row per sequence, and changes in one view appear in the other. The text view offers tabs, find and replace across files, line and column editing, spell check, encoding conversion and syntax colors. The alignment view lets you edit, sort, rename, trim, and filter sequences. Phloem also has extensive support for NEXUS files and morphological data, including building matrices from scratch, labeling and recoding characters, annotating cells and managing sections such as SETS, TREES and MRBAYES. For analysis, it aligns sequences with Clustal Omega or PRANK, builds and displays neighbor-joining trees with DecentTree, and searches NCBI with BLAST. It also checks files for mistakes as you edit (linting) and converts among FASTA, FASTQ, PHYLIP, NEXUS, Clustal and GenBank.
 
